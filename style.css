@@ -988,3 +988,109 @@ html {
   width: 100vw;
   background: #2E1033;
 }
+
+@media (max-width: 576px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+  }
+  .portfolio-item {
+    margin: 0;
+    border-radius: 0;
+    grid-column: span 2 !important;
+    grid-row-end: span 40 !important;
+    min-height: 160px;
+  }
+  .portfolio-item img {
+    height: 100%;
+    min-height: 160px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 700px) {
+  .header-content {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 8px 16px 8px;
+    position: relative;
+  }
+  .header-block {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-width: 0;
+    width: 100%;
+    gap: 8px;
+    margin-bottom: 0;
+    background: none;
+    padding: 0;
+  }
+  .header-block i {
+    font-size: 20px;
+    padding: 8px;
+    margin-bottom: 0;
+    margin-right: 8px;
+    display: inline-block;
+  }
+  .header-block div {
+    text-align: left;
+  }
+  .header-block span {
+    font-size: 13px;
+    display: block;
+  }
+  .download-cv {
+    position: static;
+    margin: 12px auto 0 auto;
+    display: block;
+    transform: none;
+    right: auto;
+    top: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .skills {
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 10px;
+  }
+  .skill-circle {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .portfolio-info-mobile {
+    display: block;
+    padding: 8px 8px 12px 8px;
+    background: #fff;
+    color: #222;
+    border-bottom: 1px solid #eee;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .portfolio-title-mobile {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+  }
+  .portfolio-desc-mobile {
+    font-size: 0.95rem;
+    margin: 0;
+    color: #666;
+  }
+}
+@media (min-width: 577px) {
+  .portfolio-info-mobile {
+    display: none;
+  }
+}
